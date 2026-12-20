@@ -50,7 +50,9 @@ npm run preview   # serves production build on :8080
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+[MITNC-1.0](LICENSE-MITNC) (LicenseRef-MITNC-1.0) for eligible original software; retained MIT grants: [LICENSE](LICENSE).
+
+MITNC-1.0 applies only to eligible original game-engine software and technical tooling to the extent AdventureNLearn holds relicensing rights. Characters, artwork, models, story, lore, music, sound assets, creative content embedded in software, contributor-owned material and third-party assets are excluded and retain their existing rights and permissions. Previously granted MIT rights, upstream licenses, dependency notices and confidentiality safeguards remain unaffected.
 
 ## Handoff (for AI / new sessions)
 
